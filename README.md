@@ -2,13 +2,18 @@
   <img src="assets/logo/Pixel%20MAY.png" alt="MAY logo" width="720" height="240">
 </p>
 
-# MAY
+<h1 align="center">MAY</h1>
 
-**Maybe A Team You Need?** Workflow skills for coding agents: plan the work, build it, get it reviewed, prove it works.
+<p align="center"><b>Maybe A Team You Need?</b><br>A workflow skill for coding agents that coordinate with each other.</p>
 
-Eleven skills and four Bash scripts for Claude Code, Codex, Pi, and Oh My Pi. Small fixes stay with one agent. Bigger work gets a coordinator, a few role workers, and a reviewer who didn't write the code. Your harness still owns models, permissions, and tools; MAY is written guidance plus small scripts, not an engine or a sandbox.
-
-[Install](#install) · [Usage](#usage) · [How it works](#how-it-works) · [Skills](#skills) · [Runtime guide](skills/may/references/runtime.md) · [Contributing](CONTRIBUTING.md)
+<p align="center">
+  <a href="#install"><strong>Install</strong></a> ·
+  <a href="#usage">Usage</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#skills">Skills</a> ·
+  <a href="skills/may/references/runtime.md">Runtime guide</a> ·
+  <a href="CONTRIBUTING.md">Contributing</a>
+</p>
 
 ## Install
 
